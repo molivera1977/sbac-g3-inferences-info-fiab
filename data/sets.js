@@ -1,7 +1,7 @@
 /* Grade 3 Reading Practice: Make and Support Inferences, Informational Texts.
    BUILT by tools/build_data.py from drafts/*.md. Do not edit by hand: change the draft, then run
    python3 tools/build_data.py (and python3 tools/check_drafts.py).
-   drafts fingerprint: 0d21763fc5c1 */
+   drafts fingerprint: 7d515d19ffee */
 window.SETS = {
  "W": {
   "passages": [
@@ -243,8 +243,8 @@ window.SETS = {
       "why": "This is true. But it tells when and where, not how Pablo feels."
      },
      {
-      "t": "They built the frame out of long bamboo poles. Abuelo sketched a big green bird with long wings.",
-      "why": "This tells what the family made. It does not prove Pablo is happy."
+      "t": "Pablo's family had worked on their kite for weeks. They built the frame out of long bamboo poles.",
+      "why": "This tells how long the family worked and what they built. It does not prove Pablo is happy."
      },
      {
       "t": "Some giant kites stood on tall poles for all to see. Other kites soared high in the sky.",
@@ -274,20 +274,20 @@ window.SETS = {
      "q": "What is the main idea of the paragraphs?",
      "choices": [
       {
-       "t": "Pablo's palms feel sweaty.",
-       "why": "This happens once. It is a detail, not what all the paragraphs are about."
+       "t": "Pablo puts a lot of glue on every square.",
+       "why": "He puts a lot of glue on his first square only. It is a detail, not what all the paragraphs are about."
       },
       {
        "t": "Pablo uses less glue so the paper won't rip.",
        "why": "Yes! After the rip, Pablo uses just a little glue, and the paper stays flat."
       },
       {
-       "t": "Pablo and Abuelo paint the bird green.",
-       "why": "No one paints in these paragraphs. They glue paper."
+       "t": "Pablo gives up after the paper rips.",
+       "why": "The paragraphs show the opposite. Pablo keeps going."
       },
       {
-       "t": "Pablo gives up on the kite.",
-       "why": "The paragraphs show the opposite. Pablo keeps going."
+       "t": "Pablo's family glues on the paper one square at a time.",
+       "why": "This is true, but it tells about the whole kite. It is not what these paragraphs are about."
       }
      ],
      "answer": 1
@@ -296,20 +296,20 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "Pablo picked up a red square.",
-       "why": "This is how it starts. It does not show how to use less glue."
+       "t": "He smeared a lot of glue on the back.",
+       "why": "This is the first square only. It does not show the new way to glue."
       },
       {
        "t": "He pressed down hard, and the delicate paper ripped.",
-       "why": "This shows a mistake, not the fix."
+       "why": "This shows a mistake, not what Pablo does next."
       },
       {
        "t": "Abuelo spread a thin line of glue to show him how.",
        "why": "Yes! This shows the new way: just a thin line of glue. That is your detail."
       },
       {
-       "t": "Pablo glued the next square all by himself.",
-       "why": "This tells how it turned out. It does not show the new way to glue."
+       "t": "Now they were gluing on the paper, one square at a time.",
+       "why": "This tells about the whole kite. It is not about these paragraphs."
       }
      ],
      "answer": 2
@@ -444,10 +444,6 @@ window.SETS = {
     "hint": "Look at what the person does, says and feels. Those are your clues.",
     "pieces": [
      {
-      "t": "That afternoon, the alarm bell rang.",
-      "why": "This tells what happens. It does not show how fast Rita is."
-     },
-     {
       "t": "Rita pulled on her boots and pants.",
       "why": "These tell what Rita puts on. They do not show how fast she does it."
      },
@@ -458,10 +454,14 @@ window.SETS = {
      {
       "t": "In less than one minute, she was on the truck.",
       "why": "Yes! Rita gets dressed and gets on the truck in less than one minute. That shows she is quick."
+     },
+     {
+      "t": "The siren wailed, and the truck rolled out the door.",
+      "why": "This tells what the truck does. It does not show how fast Rita is."
      }
     ],
     "answer": [
-     3
+     2
     ]
    },
    {
@@ -476,12 +476,12 @@ window.SETS = {
      "q": "Which sentence **best** tells the main problem box turtles face in the passage?",
      "choices": [
       {
-       "t": "Box turtles eat worms and berries.",
-       "why": "This is true, but it is not a problem. It tells what box turtles eat."
+       "t": "Box turtles cannot find a home.",
+       "why": "Box turtles live in woodlands and grassy fields. Nothing says they cannot find a home."
       },
       {
-       "t": "Box turtles sleep underground in winter.",
-       "why": "This is true, but it is not a problem. It tells what box turtles do in winter."
+       "t": "Box turtles cannot hide from predators.",
+       "why": "A box turtle can close up its shell. The closed shell protects it from many predators."
       },
       {
        "t": "Roads with cars are dangerous for box turtles.",
@@ -498,7 +498,7 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "Box turtles live on land, in woodlands and grassy fields.",
+       "t": "Most stay in one small patch of woods their whole lives.",
        "why": "This tells where box turtles live. It does not show a problem."
       },
       {
@@ -506,12 +506,12 @@ window.SETS = {
        "why": "Yes! This proves that roads are dangerous for box turtles. That is your detail."
       },
       {
-       "t": "They also munch on berries and mushrooms.",
-       "why": "This tells what box turtles eat. It does not show a problem."
+       "t": "The closed shell protects it from many predators.",
+       "why": "This shows the shell keeps the turtle safe. It does not show a problem."
       },
       {
-       "t": "The eggs hatch in late summer or fall.",
-       "why": "This tells when the eggs hatch. It does not show a problem."
+       "t": "Then she gently carried the turtle across the road.",
+       "why": "The fix is not the problem. The problem comes first."
       }
      ],
      "answer": 1
@@ -564,7 +564,7 @@ window.SETS = {
      "q": "Which of these conclusions about the author's feelings about the box turtle is supported by the passage?",
      "choices": [
       {
-       "t": "The author cares about the turtle.",
+       "t": "The author cares about the box turtle.",
        "why": "Yes! The author still thinks about the turtle and hopes it is safe."
       },
       {
@@ -572,12 +572,12 @@ window.SETS = {
        "why": "The author crouches down close to look at it. A scared person would not do that."
       },
       {
-       "t": "The author thinks the turtle is boring.",
-       "why": "The author waits patiently and learns all about box turtles. That does not show the turtle is boring."
+       "t": "The author is proud of catching the turtle.",
+       "why": "The author does not catch the turtle. Mom carries it across the road."
       },
       {
-       "t": "The author wants to keep the turtle as a pet.",
-       "why": "The author watches the turtle go back into the woods."
+       "t": "The author thinks the turtle is boring.",
+       "why": "The author waits patiently and learns all about box turtles. That does not show the turtle is boring."
       }
      ],
      "answer": 0
@@ -586,16 +586,16 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports the conclusion drawn in part A?",
      "choices": [
       {
-       "t": "Its domed brown shell was speckled with bright yellow spots.",
-       "why": "This tells what the turtle looks like. It does not show how the author feels."
+       "t": "We waited patiently, and Mom told me about box turtles.",
+       "why": "The author waits and learns. That does not show the turtle is boring."
       },
       {
-       "t": "Box turtles often wander across roads to find food or a place to lay eggs.",
-       "why": "This is a fact about box turtles. It does not show how the author feels."
+       "t": "When I crouched down to look closer, the turtle tucked its head and legs inside its shell.",
+       "why": "The turtle hides, but the author comes close. This does not show the author is afraid."
       },
       {
-       "t": "Then she gently carried the turtle across the road.",
-       "why": "This tells what Mom does. It does not show how the author feels."
+       "t": "At last, our turtle poked its head out.",
+       "why": "This tells what the turtle does. It does not show that the author caught it."
       },
       {
        "t": "I still think about that turtle, and I hope it is safe in its woodland home.",
@@ -670,8 +670,8 @@ window.SETS = {
        "why": "Yes! Creeping means moving very slowly. That is your detail."
       },
       {
-       "t": "When I crouched down to look closer, the turtle tucked its head and legs inside its shell.",
-       "why": "This shows the turtle hiding. It does not show how fast it moves."
+       "t": "Each hatchling is about the size of a quarter.",
+       "why": "This tells how big a baby turtle is. It does not show how fast it moves."
       },
       {
        "t": "Some box turtles live for more than 50 years.",
@@ -868,7 +868,7 @@ window.SETS = {
       "why": "The passage never says this. Marta makes one piñata for Leo."
      },
      {
-      "t": "Leo hits the piñata, and candy falls out.",
+      "t": "Leo hits the piñata last, and candy falls like rain.",
       "why": "This happens at the end. It is one part, not the whole passage."
      }
     ],
@@ -985,12 +985,12 @@ window.SETS = {
        "why": "Yes! This shows Abuela helping Marta learn. That is your detail."
       },
       {
-       "t": "She cut slowly and stopped before the fold.",
-       "why": "This tells what Marta does on her own. It does not show Abuela helping."
+       "t": "She folded a new strip in half.",
+       "why": "Abuela folds one strip to show Marta. It does not show Abuela cutting all the fringe."
       },
       {
-       "t": "This time the strip stayed in one piece!",
-       "why": "This tells how it turned out. It does not show Abuela helping."
+       "t": "She put down the scissors.",
+       "why": "Marta puts the scissors down, but then she tries again. She does not give up."
       }
      ],
      "answer": 1
@@ -1056,7 +1056,7 @@ window.SETS = {
        "why": "Yes! The steering wheel is on the right side so Gus can reach each mailbox. The truck is made for his job."
       },
       {
-       "t": "Gus does not need it for his job.",
+       "t": "Gus does not need the truck to do his job.",
        "why": "The passage shows the opposite. Gus uses the truck to carry the mail and reach each mailbox."
       }
      ],
@@ -1066,16 +1066,16 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "\"When I started, I was slow, and I mixed up the slots,\" Gus said.",
-       "why": "This is about learning to sort the mail. It is not about the truck."
+       "t": "Gus delivers mail in rain, sleet, snow, and summer heat.",
+       "why": "This tells that Gus works in all kinds of weather. It does not say the truck drives only on sunny days."
       },
       {
        "t": "Its steering wheel is on the right side, so Gus can reach each mailbox from his seat.",
        "why": "Yes! The truck is built so Gus can reach the mailboxes. That is your detail."
       },
       {
-       "t": "A machine had already put most of the letters in order.",
-       "why": "This is true, but it tells what the machine does. It is not about the truck."
+       "t": "But Gus still had to sort some magazines, catalogs and large envelopes by hand.",
+       "why": "This tells about sorting the mail at the post office. It is not about the truck."
       },
       {
        "t": "He carried the mail in his satchel, a big shoulder bag.",
@@ -1296,8 +1296,8 @@ window.SETS = {
     "hint": "Read the idea in the question. Look at each sentence. Ask: Does this prove the idea? A true sentence is not always proof.",
     "choices": [
      {
-      "t": "It has a gray-brown back, a reddish-orange chest, and a yellow beak.",
-      "why": "This tells what a robin looks like. It does not compare robins to people."
+      "t": "Back in the maple tree, the mother robin pressed grass and twigs into a cup shape.",
+      "why": "This tells what the mother robin does with grass and twigs. It does not compare robins to people."
      },
      {
       "t": "One April morning, a robin perched in the maple tree outside my window.",
@@ -1326,7 +1326,7 @@ window.SETS = {
      "choices": [
       {
        "t": "Robins are very lazy.",
-       "why": "The passage shows the opposite. The robins are busy all day."
+       "why": "Nothing in the passage shows the robins being lazy."
       },
       {
        "t": "Robins are very mean.",
@@ -1347,20 +1347,20 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "Soon there were four sky-blue eggs in the nest.",
-       "why": "This tells about the eggs. It does not show the parents working."
+       "t": "Then she flew away.",
+       "why": "She flies off to get more grass, and she is back a minute later. This does not show that robins are lazy."
       },
       {
        "t": "From early morning until dusk, the parents flew back and forth with earthworms and insects.",
        "why": "Yes! The parents bring food all day long. That is your detail."
       },
       {
-       "t": "Leaving the nest is a dangerous time for young robins.",
-       "why": "This tells about a danger. It does not show the parents working."
+       "t": "These speckled fledglings cannot fly well at first.",
+       "why": "This is only at first. Soon they fly from tree to tree. It does not show that robins are slow."
       },
       {
-       "t": "It has a gray-brown back, a reddish-orange chest, and a yellow beak.",
-       "why": "This tells what a robin looks like. It does not show the parents working."
+       "t": "Suddenly, it yanked a long, wriggling earthworm out of the ground.",
+       "why": "The robin is catching its food. That does not show that robins are mean."
       }
      ],
      "answer": 1
@@ -1550,7 +1550,7 @@ window.SETS = {
       "why": "Yes! The whole passage is about Finn learning to sew a quilt with Grandma."
      },
      {
-      "t": "Finn sews a quilt to sell in Paducah.",
+      "t": "Finn and Grandma sew a quilt to sell in Paducah.",
       "why": "The passage never says this. The quilt is for Finn's bed."
      },
      {
@@ -1647,11 +1647,11 @@ window.SETS = {
       },
       {
        "t": "Grandma sews the whole block for Finn.",
-       "why": "Grandma pins only the first corner. Finn sews the block by himself."
+       "why": "Grandma takes out Finn's stitches so he can try again, but Finn sews the block by himself."
       },
       {
-       "t": "Finn decides that sewing is too hard.",
-       "why": "Finn does not give up. He tries again."
+       "t": "Finn needs a thimble to keep his finger safe.",
+       "why": "Grandma gives Finn the thimble before these paragraphs. It is not what they are about."
       }
      ],
      "answer": 0
@@ -1660,20 +1660,20 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "Finn sewed two squares together with tidy stitches.",
-       "why": "This is how the sewing starts. It does not show how the corners get fixed."
+       "t": "The green square stuck out past the plaid one.",
+       "why": "This shows the mistake, not the fix."
       },
       {
-       "t": "But when he unfolded the fabric, the corners did not match.",
-       "why": "This shows the mistake, not the fix."
+       "t": "She plucked out Finn's stitches.",
+       "why": "Grandma takes out Finn's stitches. It does not show who sews the block."
       },
       {
        "t": "Grandma showed Finn how to pin the corners so they could not slide.",
        "why": "Yes! The pins keep the corners from sliding. Part B is your Detail. It proves your Part A answer."
       },
       {
-       "t": "This time, the corners matched perfectly!",
-       "why": "This tells how it turned out. It does not show what made the corners match."
+       "t": "Next, Grandma gave Finn a needle and a thimble (a metal cap that keeps your fingertip safe).",
+       "why": "This happens before the paragraphs. It does not show how the corners get fixed."
       }
      ],
      "answer": 2
@@ -1775,8 +1775,8 @@ window.SETS = {
     "stem": "Which sentence **best** describes the main idea of the passage?",
     "choices": [
      {
-      "t": "Every family in Iowa borrows all of its books from a bookmobile like Ms. Hart's.",
-      "why": "This says every family. The passage never says that. It tells about families who live on farms far from town."
+      "t": "Families in Iowa get all of their books from bookmobiles like Ms. Hart's.",
+      "why": "The passage never says that. It tells about some families who live on farms far from town."
      },
      {
       "t": "The shelves on Ms. Hart's bookmobile are tilted back so the books stay put.",
@@ -1835,16 +1835,16 @@ window.SETS = {
      "q": "Which sentence **best** tells the main problem red-headed woodpeckers face in the passage?",
      "choices": [
       {
-       "t": "Red-headed woodpeckers eat many kinds of food.",
-       "why": "This is true, but it is not a problem. It tells what these woodpeckers eat."
+       "t": "Red-headed woodpeckers cannot dig into wood.",
+       "why": "The male carves a deep hole with his sturdy beak. These birds can dig into wood."
       },
       {
        "t": "Red-headed woodpeckers are losing places to nest.",
        "why": "Yes! People cut down the dead trees these birds need, so there are fewer places to raise their young. Answer first. Then find the proof."
       },
       {
-       "t": "Red-headed woodpeckers catch insects in midair.",
-       "why": "This is true, but it is not a problem. It tells how these woodpeckers hunt."
+       "t": "Red-headed woodpeckers have no food in winter.",
+       "why": "In fall and winter, they eat food from oak and beech trees. They do have food."
       },
       {
        "t": "Red-headed woodpeckers chase intruders away.",
@@ -1857,12 +1857,12 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "They also eat berries, fruit, and corn.",
-       "why": "This tells about food. It does not show a problem."
+       "t": "Most woodpeckers find their prey by pecking into wood.",
+       "why": "This tells how most woodpeckers find food. It does not show a problem."
       },
       {
-       "t": "When a gnat buzzes past, the woodpecker swoops out and grabs it, like an outfielder catching a fly ball.",
-       "why": "This tells how the woodpecker catches insects. It is not a problem."
+       "t": "In fall and winter, much of their food comes from oak and beech trees.",
+       "why": "This tells what they eat in fall and winter. It does not show a problem."
       },
       {
        "t": "They often chase intruders away from their snags.",
@@ -1921,16 +1921,16 @@ window.SETS = {
        "why": "The author tells what the dead tree looks like. Nothing shows that the author feels sorry for it."
       },
       {
-       "t": "The author wants to catch the woodpecker.",
+       "t": "The author would love to catch the woodpecker.",
        "why": "The author only watches the woodpecker, even with binoculars. Nothing shows the author wants to catch it."
       },
       {
-       "t": "The author is amazed by the woodpecker.",
-       "why": "Yes! The author still can hardly believe what the woodpecker can do. Answer first. Then find the proof."
+       "t": "The author thinks red-headed woodpeckers are amazing hunters.",
+       "why": "Yes! The author still can hardly believe the way the woodpecker snatches insects out of the air. Answer first. Then find the proof."
       },
       {
-       "t": "The author thinks woodpeckers are boring.",
-       "why": "The author watches the woodpecker during practice and comes back with binoculars. That is not boring."
+       "t": "The author thinks red-headed woodpeckers are too small to notice.",
+       "why": "These birds are not very big, but the author notices one right away."
       }
      ],
      "answer": 2
@@ -1943,12 +1943,12 @@ window.SETS = {
        "why": "This tells what the dead tree looks like. It does not show how the author feels about woodpeckers."
       },
       {
-       "t": "Red-headed woodpeckers are a little bigger than a robin.",
-       "why": "This is a fact about the birds' size. It does not tell the author's feelings."
+       "t": "Red-headed woodpeckers are not very big.",
+       "why": "This is a fact about the birds' size. It does not show that they are too small to notice."
       },
       {
-       "t": "But people often cut down snags and trim off dead branches.",
-       "why": "This is a fact about what people do. It does not tell how the author feels."
+       "t": "The next week, I brought my binoculars to practice.",
+       "why": "Binoculars help you see a bird that is far away. The author brings them to watch the bird, not to catch it."
       },
       {
        "t": "I still could not believe that a woodpecker could snatch insects right out of the air.",
@@ -1971,16 +1971,16 @@ window.SETS = {
       "why": "This compares the beak to a chisel. A chisel is a tool, not a person."
      },
      {
-      "t": "They perch very still on a branch or a fence post and watch for flying beetles and gnats.",
-      "why": "This tells how the woodpeckers wait for insects. It does not compare them to people."
+      "t": "Their crimson, white, and black feathers are so bold that some people call them \"flying checkerboards.\"",
+      "why": "This tells what some people call these birds. A checkerboard is a thing, not a person."
      },
      {
       "t": "When a gnat buzzes past, the woodpecker swoops out and grabs it, like an outfielder catching a fly ball.",
       "why": "Yes! The author compares the woodpecker to an outfielder catching a ball. An outfielder is a person, so this proves red-headed woodpeckers can act as people do."
      },
      {
-      "t": "Many pairs use the same cavity year after year.",
-      "why": "This tells where the birds nest. It does not compare them to people."
+      "t": "About a month later, they leave the nest.",
+      "why": "This tells when the young birds leave the nest. It does not compare them to people."
      }
     ],
     "answer": 2
@@ -1996,7 +1996,7 @@ window.SETS = {
      "choices": [
       {
        "t": "Red-headed woodpeckers are sleepy.",
-       "why": "The birds sit still while they watch for insects. That is not the same as being sleepy."
+       "why": "Only the new chicks have their eyes shut. Nothing shows the birds are sleepy."
       },
       {
        "t": "Red-headed woodpeckers are picky.",
@@ -2007,8 +2007,8 @@ window.SETS = {
        "why": "Yes! Bold means not afraid. These woodpeckers even fight much bigger woodpeckers. Answer first. Then find the proof."
       },
       {
-       "t": "Red-headed woodpeckers are gentle.",
-       "why": "Nothing in the passage shows these woodpeckers being gentle."
+       "t": "Red-headed woodpeckers are lazy.",
+       "why": "Sitting still to watch for insects is a way to hunt. That is not being lazy."
       }
      ],
      "answer": 2
@@ -2018,15 +2018,15 @@ window.SETS = {
      "choices": [
       {
        "t": "They perch very still on a branch or a fence post and watch for flying beetles and gnats.",
-       "why": "This tells how they hunt. It does not prove your Part A answer."
+       "why": "This tells how they hunt. Sitting still to hunt is not being lazy. It does not prove your Part A answer."
       },
       {
-       "t": "The male does most of the carving.",
-       "why": "This tells who carves the nest. It does not prove your Part A answer."
+       "t": "The chicks hatch with their eyes shut.",
+       "why": "This tells about new chicks only. It does not prove your Part A answer."
       },
       {
        "t": "Many pairs use the same cavity year after year.",
-       "why": "This tells where the birds nest. It does not describe how they act toward other birds."
+       "why": "This tells where the birds nest. It does not show that they are picky."
       },
       {
        "t": "They will even pick fights with woodpeckers that are much bigger than they are.",
@@ -2230,7 +2230,7 @@ window.SETS = {
     "stem": "Which sentence **best** describes the main idea of the passage?",
     "choices": [
      {
-      "t": "Aunt Hattie sells baskets at a roadside stand.",
+      "t": "Aunt Hattie sells baskets at a stand beside the highway.",
       "why": "This is true, but it is one detail. The main idea tells what the whole passage is about."
      },
      {
@@ -2300,8 +2300,8 @@ window.SETS = {
       "why": "Yes! Nia can hardly wait, and she bounces on her toes. That proves she is looking forward to it."
      },
      {
-      "t": "Each basket was handmade. Cars hummed past on the highway, and tourists stopped to look.",
-      "why": "This tells about the stand and the road. It does not tell how Nia feels."
+      "t": "Gullah families have sewn sweetgrass baskets for more than 300 years. The skill first came from West Africa.",
+      "why": "This tells about Gullah families long ago. It does not tell how Nia feels."
      },
      {
       "t": "Nia tried again on her own. This time the row lay smooth and sturdy.",
@@ -2334,8 +2334,8 @@ window.SETS = {
        "why": "This is true, but it is one detail. It is not what all the paragraphs are about."
       },
       {
-       "t": "Aunt Hattie does not want to teach Nia.",
-       "why": "The paragraphs show the opposite. Aunt Hattie tells Nia it is her turn."
+       "t": "The breeze cleans the baskets for Gullah families.",
+       "why": "The breeze blows the husks off the rice, not dust off the baskets."
       },
       {
        "t": "Sweetgrass grows only in West Africa.",
@@ -2361,7 +2361,7 @@ window.SETS = {
       },
       {
        "t": "They tossed the rice into the air, and the breeze blew the dusty husks away.",
-       "why": "This tells how rice was cleaned. It does not prove the main idea."
+       "why": "This tells how rice was cleaned. The breeze cleans the rice, not the baskets. It does not prove the main idea."
       }
      ],
      "answer": 2
@@ -2463,8 +2463,8 @@ window.SETS = {
     "stem": "Which sentence **best** describes the main idea of the passage?",
     "choices": [
      {
-      "t": "All the animals at the zoo eat leaves and lettuce, just like Tessa's giraffes do.",
-      "why": "The passage does not say this. It tells about giraffes, not all zoo animals."
+      "t": "The other animals at the zoo eat leaves and lettuce, just like Tessa's giraffes do.",
+      "why": "The passage does not say this. It tells about giraffes, not the other zoo animals."
      },
      {
       "t": "A giraffe can use its long, dark tongue to pull leaves right off a branch.",
@@ -2527,16 +2527,16 @@ window.SETS = {
        "why": "Yes! The passage says hummingbirds face a danger, and then tells how they crash into windows they cannot see."
       },
       {
-       "t": "They fly south for the winter each year.",
-       "why": "This is true, but it is not a problem. It is a trip they take every year."
+       "t": "They cannot find enough food to eat.",
+       "why": "Hummingbirds do eat many times a day. But nothing says they cannot find food."
       },
       {
        "t": "People put stickers on windows to help them.",
        "why": "The fix is not the problem. The problem comes first."
       },
       {
-       "t": "Only the males have bright red throats.",
-       "why": "This is true, but it is not a problem. It tells how the birds look."
+       "t": "Their eggs are too small to hatch.",
+       "why": "The eggs are tiny, but they hatch. After about three weeks, the chicks leave the nest."
       }
      ],
      "answer": 0
@@ -2545,12 +2545,12 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "Its wings beat about 50 times each second, and that makes the hum.",
-       "why": "This tells about the wings. It does not show a problem."
+       "t": "A hummingbird must eat many times a day.",
+       "why": "This tells how often hummingbirds eat. It does not show a problem."
       },
       {
-       "t": "Many fly all the way across the Gulf of Mexico without stopping!",
-       "why": "This tells about the long trip. It does not prove the problem."
+       "t": "Now birds can see the glass and swerve away.",
+       "why": "The fix is not the problem. The problem comes first."
       },
       {
        "t": "Many hummingbirds are hurt or killed when they crash into windows.",
@@ -2558,7 +2558,7 @@ window.SETS = {
       },
       {
        "t": "She usually lays two eggs, each no bigger than a jelly bean.",
-       "why": "This tells about the eggs. It does not show a problem."
+       "why": "This tells how small the eggs are. It does not show that they cannot hatch."
       }
      ],
      "answer": 2
@@ -2609,20 +2609,20 @@ window.SETS = {
      "q": "Which of these conclusions about the author's feelings about hummingbirds is supported by the passage?",
      "choices": [
       {
-       "t": "The author cares about them.",
-       "why": "Yes! The author works to keep the hummingbirds safe at the window."
+       "t": "The author thinks hummingbirds are tough little travelers.",
+       "why": "Yes! The author tells how far these tiny birds fly without stopping, and ends that sentence with an exclamation point. Answer first. Then find the proof."
       },
       {
        "t": "The author is afraid of them.",
        "why": "Nothing in the passage shows fear. The author watches them up close."
       },
       {
-       "t": "The author thinks they are boring.",
-       "why": "The author watches them all summer and learns all about them. That is not boring."
+       "t": "The author is glad when the feeder hangs empty.",
+       "why": "The feeder is empty because the birds flew south. Nothing shows the author is glad about that."
       },
       {
-       "t": "The author wants them to stay away.",
-       "why": "The author does the opposite. The author hangs a feeder so they will come close."
+       "t": "The author thinks hummingbirds are too tiny to see.",
+       "why": "The birds are tiny, but the author sees one up close, even its red throat."
       }
      ],
      "answer": 0
@@ -2632,19 +2632,19 @@ window.SETS = {
      "choices": [
       {
        "t": "Then, on the fourth morning, I heard a tiny hum, like a bee.",
-       "why": "This tells when the first hummingbird came. It does not show how the author feels."
+       "why": "This tells when the first hummingbird came. The hum sounds like a bee, but nothing shows the author is afraid."
       },
       {
-       "t": "Its throat glittered bright red in the sun.",
-       "why": "This tells how the bird looks. It does not show the author's feelings."
+       "t": "A bird not much longer than my finger hovered by the feeder.",
+       "why": "This tells how small the bird is. The author still sees it up close."
       },
       {
-       "t": "I will always do my best to keep my tiny friends safe.",
-       "why": "Yes! Part B is your Detail. It proves your Part A answer. The author calls them friends and wants to keep them safe."
+       "t": "Many fly all the way across the Gulf of Mexico without stopping!",
+       "why": "Yes! Part B is your Detail. It proves your Part A answer. A tiny bird that crosses the whole Gulf without stopping is tough."
       },
       {
        "t": "The feeder hung quiet and empty all winter.",
-       "why": "This tells about the feeder. It does not show how the author feels about the birds."
+       "why": "This tells about the feeder. It does not show that the author is glad."
       }
      ],
      "answer": 2
@@ -2659,8 +2659,8 @@ window.SETS = {
     "stem": "The reader can infer that hummingbirds and kids are alike in one way. Which sentence from the passage **best** supports this inference?",
     "choices": [
      {
-      "t": "Then, on the fourth morning, I heard a tiny hum, like a bee.",
-      "why": "This compares the sound to a bee, not to a person."
+      "t": "Before the birds came back, we stuck rows of little white stickers all over the outside of our kitchen window.",
+      "why": "This tells what the author and Grandpa did. It does not compare hummingbirds to kids."
      },
      {
       "t": "Its wings beat about 50 times each second, and that makes the hum.",
@@ -2688,7 +2688,7 @@ window.SETS = {
      "choices": [
       {
        "t": "Hummingbirds are very lazy.",
-       "why": "Hummingbirds stay busy. They guard their food and eat many times a day. Nothing shows they are lazy."
+       "why": "Hummingbirds eat a lot to get ready for a long trip. That is not being lazy."
       },
       {
        "t": "Hummingbirds are very fierce.",
@@ -2700,7 +2700,7 @@ window.SETS = {
       },
       {
        "t": "Hummingbirds are very gentle.",
-       "why": "The hummingbird at the feeder does not act gently toward other hummingbirds. Nothing shows it is gentle."
+       "why": "The nest is made of soft fluff, but that does not tell how the birds act. Nothing shows the birds acting gently."
       }
      ],
      "answer": 1
@@ -2710,19 +2710,19 @@ window.SETS = {
      "choices": [
       {
        "t": "At the end of summer, hummingbirds eat and eat until they are plump.",
-       "why": "This tells how the birds get ready for their long trip. It does not show how they act toward other birds."
+       "why": "This tells how the birds get ready for their long trip. Eating a lot is not being lazy."
       },
       {
        "t": "Each time another hummingbird came close, he zoomed straight at it and chased it over the fence.",
        "why": "Yes! Part B is your Detail. It proves your Part A answer. Zooming at another bird and chasing it away is fierce."
       },
       {
-       "t": "Their long tongues reach deep inside to lap up the sugary nectar.",
-       "why": "This tells how the birds drink nectar. It does not prove the idea."
+       "t": "It can hover in one spot like a helicopter.",
+       "why": "Hovering in one spot is not the same as being slow. Its wings beat very fast."
       },
       {
-       "t": "Then they migrate south to Mexico and Central America for the winter.",
-       "why": "This tells where the birds go. It does not show how the male acts."
+       "t": "She makes it from soft plant fluff.",
+       "why": "This tells what the nest is made of. It does not show how hummingbirds act."
       }
      ],
      "answer": 1
@@ -2911,11 +2911,11 @@ window.SETS = {
       "why": "This is true, but it is one detail. The main idea tells what the whole passage is about."
      },
      {
-      "t": "Mateo learns to make Carnival masks with his uncle.",
+      "t": "Mateo learns to make masks with his uncle.",
       "why": "Yes! The whole passage is about Mateo learning to make masks with Tío Tomás."
      },
      {
-      "t": "Mateo dances in the Carnival parade in Ponce.",
+      "t": "Mateo dances in the big Carnival parade in Ponce.",
       "why": "The passage never says Mateo dances. He watches the dancers in the plaza."
      },
      {
@@ -3140,8 +3140,8 @@ window.SETS = {
     "stem": "Which sentence **best** describes the main idea of the passage?",
     "choices": [
      {
-      "t": "All bakers wake up at three o'clock in the morning to bake their fresh bread.",
-      "why": "This says all bakers. The passage only tells about Omar. It does not say every baker starts at three o'clock."
+      "t": "Bakers all across the country start their work at three o'clock in the morning each day.",
+      "why": "The passage only tells about Omar. It does not say other bakers start at three o'clock."
      },
      {
       "t": "Omar's sourdough starter is older than his bakery, and he feeds it every day.",
@@ -3200,16 +3200,16 @@ window.SETS = {
      "q": "Which sentence **best** tells the main problem pikas face in the passage?",
      "choices": [
       {
-       "t": "Pikas carry plants in their mouths.",
-       "why": "This is true, but it is not a problem. It tells how a pika moves its food."
+       "t": "Pikas must fight other pikas for every rock.",
+       "why": "Each pika guards its own patch of rocks. The passage never says pikas must fight for every rock."
       },
       {
        "t": "Pikas can overheat on hot summer days.",
        "why": "Yes! Pikas have trouble cooling off, and too much heat can kill them. Answer first. Then find the proof."
       },
       {
-       "t": "Pikas chase other pikas off their rocks.",
-       "why": "This is true, but it is not the big trouble. It tells how a pika guards its own rocks."
+       "t": "Pikas have disappeared because hawks and coyotes hunt them.",
+       "why": "Hawks and coyotes hunt pikas, but a pika's color helps it hide. The passage never says hunters are the reason pikas are gone."
       },
       {
        "t": "Pikas hide in shady rocks on hot days.",
@@ -3222,12 +3222,12 @@ window.SETS = {
      "q": "Which sentence from the passage **best** supports your answer in part A?",
      "choices": [
       {
-       "t": "Soon it scurried back with a bundle of grass stems and wildflowers sticking out of both sides of its mouth.",
-       "why": "This is true, but it does not prove there is a problem. It tells how the pika carries plants."
-      },
-      {
        "t": "Each pika guards its own patch of rocks and chases away other pikas that come too close.",
        "why": "This tells how a pika guards its rocks. It does not show the big trouble pikas face."
+      },
+      {
+       "t": "Its gray-brown color blends in with the rocks, which helps it hide from predators such as hawks, weasels, and coyotes.",
+       "why": "This tells how a pika hides from hunters. It does not show the big trouble pikas face."
       },
       {
        "t": "On hot afternoons, pikas retreat deep into the shady rocks.",
@@ -3336,12 +3336,12 @@ window.SETS = {
     "stem": "The reader can infer that pikas behave like people at times. Which sentence from the passage **best** supports this inference?",
     "choices": [
      {
-      "t": "A pika looks like a hamster, but it is actually a close relative of the rabbit.",
-      "why": "This compares a pika to a hamster and to a rabbit. Those are animals, not people."
+      "t": "In spring, a mother pika gives birth to two to four babies.",
+      "why": "People have babies too, but this sentence does not compare pikas to people. It only tells how many babies a pika has."
      },
      {
-      "t": "A haypile can grow as big as a laundry basket.",
-      "why": "This compares a haypile to a basket. A basket is a thing, not a person."
+      "t": "Each pika guards its own patch of rocks and chases away other pikas that come too close.",
+      "why": "This tells how a pika guards its rocks. It does not compare pikas to people."
      },
      {
       "t": "Like a family stocking its pantry before a big snowstorm, pikas pack their dens with hay before winter.",
@@ -3398,8 +3398,8 @@ window.SETS = {
        "why": "This tells about the pika's fur. Soft fur does not show how a pika acts."
       },
       {
-       "t": "Deep beneath the surface, the rocks stay cool in summer and warm in winter.",
-       "why": "This tells about the pika's home. It does not show how a pika acts."
+       "t": "\"That's a pika,\" Mom whispered.",
+       "why": "This tells how Mom talks, not how the pika sounds. It does not show how a pika acts."
       }
      ],
      "answer": 0
@@ -3582,11 +3582,11 @@ window.SETS = {
       "why": "This is true, but it is one detail. The main idea tells what the whole passage is about."
      },
      {
-      "t": "Inés carves her own jaguar from copal wood.",
+      "t": "Inés carves her own jaguar from a copal branch.",
       "why": "Abuelo carves the animals. Inés sands the jaguar and paints its tail."
      },
      {
-      "t": "Inés learns how to make alebrijes from her grandfather.",
+      "t": "Inés learns to make alebrijes from her grandfather.",
       "why": "Yes! The whole passage is about Inés learning to make alebrijes with Abuelo."
      },
      {
@@ -3637,7 +3637,7 @@ window.SETS = {
     "p": 0,
     "type": "mc",
     "skill": "Which sentences support the idea",
-    "stem": "Which sentences from the passage **best** support that Inés can't wait to paint an alebrije?",
+    "stem": "Which sentences from the passage **best** support that Inés can't wait to paint?",
     "choices": [
      {
       "t": "Inés had dreamed about this day all week. Today Abuelo would finally let her help paint an alebrije!",
@@ -3811,8 +3811,8 @@ window.SETS = {
     "stem": "Which sentence **best** describes the main idea of the passage?",
     "choices": [
      {
-      "t": "Every violin gets an open seam in winter, when the air is very dry.",
-      "why": "The passage says this happens sometimes. It does not say it happens to every violin."
+      "t": "Violins always get open seams in winter, when the air inside houses is dry.",
+      "why": "The passage says this happens sometimes. It does not say it always happens."
      },
      {
       "t": "Hide glue holds tight, but a luthier can loosen it later with warm water.",
@@ -3840,24 +3840,24 @@ window.SETS = {
     "layout": "list",
     "pieces": [
      {
-      "t": "Iris heated the glue in a small pot until it was warm and runny.",
-      "why": "This is one step of the job. It does not show that Iris is protective."
-     },
-     {
-      "t": "She slid a thin palette knife into the open seam to spread the glue inside.",
-      "why": "This tells how Iris spreads the glue. It does not prove she is protective."
-     },
-     {
       "t": "Then she attached six small clamps along the edge.",
       "why": "This tells how many clamps Iris used. It does not prove she is protective."
      },
      {
       "t": "She slipped a soft cork pad under each clamp so the wood would not get dented.",
       "why": "Yes! Iris pads every clamp so the wood will not get hurt. That shows she is protective of the instruments."
+     },
+     {
+      "t": "The clamps would stay on overnight while the glue slowly hardened.",
+      "why": "This tells how long the clamps stay on. It does not show that Iris is protective."
+     },
+     {
+      "t": "Luthiers have used hide glue for centuries.",
+      "why": "This tells how long luthiers have used hide glue. It does not prove she is protective."
      }
     ],
     "answer": [
-     3
+     1
     ]
    },
    {
@@ -3871,12 +3871,12 @@ window.SETS = {
      "q": "Which sentence **best** tells the main problem armadillos face in the passage?",
      "choices": [
       {
-       "t": "Armadillos walk under water to cross creeks.",
-       "why": "This is true, but it is not a problem. It tells something armadillos can do."
+       "t": "Armadillos must swim across every river they find.",
+       "why": "Armadillos can cross water, but the passage never says they must cross every river."
       },
       {
-       "t": "Armadillos have four babies at a time.",
-       "why": "This is true, but it is not the big trouble. It tells how many babies an armadillo has."
+       "t": "Mother armadillos have too many babies to feed.",
+       "why": "A mother armadillo has four babies at once. Nothing says she cannot feed them."
       },
       {
        "t": "Armadillos stay in burrows when it freezes.",
@@ -3894,11 +3894,11 @@ window.SETS = {
      "choices": [
       {
        "t": "That is long enough to stroll across the bottom of a narrow creek.",
-       "why": "This tells what an armadillo can do in the water. It does not show a problem."
+       "why": "This tells how an armadillo can cross a creek. It does not show the big trouble."
       },
       {
        "t": "A mother armadillo almost always gives birth to four babies at once, deep inside her burrow.",
-       "why": "This is true, but it does not prove there is a problem. It is a fact about babies."
+       "why": "This tells how many babies are born at once. It does not show a problem."
       },
       {
        "t": "When freezing weather arrives, an armadillo stays inside its burrow.",
@@ -4007,20 +4007,20 @@ window.SETS = {
     "stem": "The reader can infer that armadillos and people are similar. Which sentence from the passage **best** supports this inference?",
     "choices": [
      {
-      "t": "A grayish animal about the size of a house cat was poking its long, pointed snout into the soil.",
-      "why": "This compares an armadillo's size to a cat. A cat is an animal, not a person."
+      "t": "Many people believe armadillos can curl up into a ball.",
+      "why": "This tells what some people believe. It does not compare armadillos to people."
      },
      {
       "t": "Like a swimmer taking a deep breath before a dive, an armadillo can hold its breath for up to six minutes.",
       "why": "Yes! The author compares the armadillo to a swimmer who holds a breath. That proves armadillos and people are similar."
      },
      {
-      "t": "To float across a wider river, it gulps air until its stomach puffs up like a balloon.",
-      "why": "This compares the armadillo's stomach to a balloon. A balloon is a thing, not a person."
+      "t": "It scraped out a shallow hole, sniffed, and gobbled up something wriggly.",
+      "why": "This tells how the armadillo digs and eats. It does not compare armadillos to people."
      },
      {
-      "t": "A mother armadillo almost always gives birth to four babies at once, deep inside her burrow.",
-      "why": "People have babies too, but this sentence does not compare armadillos to people. It only tells how many babies an armadillo has."
+      "t": "A grown armadillo is roughly two and a half feet long from its snout to the tip of its tail.",
+      "why": "This tells how long an armadillo is. It does not compare armadillos to people."
      }
     ],
     "answer": 1
@@ -4069,8 +4069,8 @@ window.SETS = {
        "why": "This tells when armadillos rest. It does not prove your Part A answer."
       },
       {
-       "t": "At birth, a newborn armadillo's shell is soft, like leather.",
-       "why": "This tells about a newborn's shell. It does not show how armadillos act."
+       "t": "Strips of softer skin between the bony parts let the animal bend.",
+       "why": "Only the strips between the bony parts are soft. It does not show how armadillos act."
       }
      ],
      "answer": 1
