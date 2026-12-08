@@ -209,6 +209,34 @@
 
   // One entry per student; per set: every finished try (first = the oldest, latest = the newest, best = the highest),
   // and a try still in progress
+  /* ⏭ A SKIP (Marcos 12/7, "Warn + show each skip"): a part started before the part before it was finished. Only the
+     teacher's PIN opens that (app.js skipAhead), so it is worked out from the rows: the part's first start (any row, any
+     status) came before the first finished take of the part before it, or there is none. Shown on the part's own column
+     of Finished and in the In progress list. → { student's normName: { part: the part before it } } */
+  const PART_ORDER = ['W', 'R', 'TA', 'TB'];
+  const partName = l => `${l === 'W' || l === 'R' ? 'the ' : ''}${A.SET_NAMES[l]}`;
+  const skipHTML = prev => `<span class="t-skip" title="Started before finishing ${esc(partName(prev))}: opened with the teacher's PIN">⏭ skipped ${esc(A.SET_NAMES[prev])}</span>`;
+  function skipsOf(rows) {
+    const t = v => Date.parse(v) || 0;
+    const by = {};
+    rows.forEach(r => {
+      const key = normName(r.name);
+      if (!key || !SETS[r.set]) return;
+      const s = by[key] || (by[key] = {});
+      const p = s[A.levelOf(r.set)] || (s[A.levelOf(r.set)] = { start: 0, done: 0 });
+      const started = t(r.startedAt) || t(r.savedAt);
+      if (started && (!p.start || started < p.start)) p.start = started;
+      const fin = r.status === 'Finished' ? (t(r.finishedAt) || t(r.updatedAt)) : 0;
+      if (fin && (!p.done || fin < p.done)) p.done = fin;
+    });
+    const out = {};
+    Object.entries(by).forEach(([key, s]) => PART_ORDER.slice(1).forEach((l, i) => {
+      const prev = PART_ORDER[i];
+      if (s[l] && s[l].start && !(s[prev] && s[prev].done && s[prev].done <= s[l].start)) (out[key] || (out[key] = {}))[l] = prev;
+    }));
+    return out;
+  }
+
   function groupStudents(rows) {
     const out = {};
     rows.forEach(r => {
@@ -229,6 +257,8 @@
       if (c.now && c.latest && rowTime(c.latest) >= rowTime(c.now)) c.now = null;
       if (!c.latest && !c.now) delete st.sets[s];
     }));
+    const skips = skipsOf(rows);
+    Object.entries(out).forEach(([key, st]) => { st.skipped = skips[key] || {}; });
     return Object.values(out).filter(st => Object.keys(st.sets).length)
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
   }
@@ -496,27 +526,28 @@
 
   function classHTML() {
     // 📍 Right Now (11/21, from the class dashboard): the student with the lowest share right comes first, then the newest
-    const working = students.flatMap(st => ALL_SETS.filter(s => st.sets[s] && st.sets[s].now).map(s => ({ name: st.name, r: st.sets[s].now })))
+    const working = students.flatMap(st => ALL_SETS.filter(s => st.sets[s] && st.sets[s].now).map(s => ({ name: st.name, r: st.sets[s].now, skip: (st.skipped || {})[A.levelOf(s)] })))
       .sort((a, b) => liveShare(a.r) - liveShare(b.r) || rowTime(b.r) - rowTime(a.r));
     workingList = working;
     const finished = students.reduce((n, st) => n + Object.values(st.sets).reduce((k, c) => k + c.tries.length, 0), 0);
-    const cell = c => {
+    const cell = (c, st, s) => {
       if (!c) return '<span class="t-none">—</span>';
       // 1st try → latest try, how many tries and the best (one try: its score and "1 try")
       const n = c.tries.length;
       const done = !n ? '' : n === 1 ? `<b>${pctHTML(c.first)}</b><span>1 try</span>`
         : `<b>${pctHTML(c.first)} → ${pctHTML(c.latest)}</b><span>${n} tries · best ${pctOf(c.best)}%</span>`;
       const now = c.now ? `<span class="t-now">▶ ${liveText(c.now)}</span>` : '';
-      return done + now;
+      const skip = st && st.skipped && st.skipped[s] ? skipHTML(st.skipped[s]) : '';   // on the part's own column (Review, Test A, Test B)
+      return done + now + skip;
     };
     return `<p class="t-sum">${students.length} ${students.length === 1 ? 'student' : 'students'} · ${finished} finished ${finished === 1 ? 'set' : 'sets'} · ${working.length} in progress</p>
       <h3 class="t-sub">In progress <span>(saved after every answer · lowest share right first${tSample ? ' · sample' : ` · updates by itself every ${AUTO_MS / 1000} seconds`})</span></h3>
       ${tSample ? '' : `<p id="t-updated" class="t-updated">Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' })}</p>`}
-      ${working.length ? `<p class="t-hint">🔎 Tap a numbered box to see that question: what the student picked and the right answer.</p><ul class="t-working">${working.map(w => `<li><b>${esc(w.name)}</b> · ${setLabel(w.r.set)} · ${soFarHTML(w.r)}
+      ${working.length ? `<p class="t-hint">🔎 Tap a numbered box to see that question: what the student picked and the right answer.</p><ul class="t-working">${working.map(w => `<li><b>${esc(w.name)}</b> · ${setLabel(w.r.set)}${w.skip ? ` ${skipHTML(w.skip)}` : ''} · ${soFarHTML(w.r)}
         <span class="t-ago">${ago(w.r.updatedAt)}</span>${liveStrip(w)}${liveMissed(w.r)}</li>`).join('')}</ul>` : '<p class="t-msg">No one is in the middle of a set.</p>'}
       <h3 class="t-sub">Finished <span>(1st try → latest try · ▶ = working on it now)</span></h3>
       <div class="t-wrap"><table class="t-table"><thead><tr><th>Student</th>${ALL_SETS.map(s => `<th>${setLabel(s)}</th>`).join('')}</tr></thead>
-        <tbody>${students.map(st => `<tr><td>${esc(st.name)}</td>${ALL_SETS.map(s => scCellHTML(st, s, cell(st.sets[s]))).join('')}</tr>`).join('')}</tbody></table></div>
+        <tbody>${students.map(st => `<tr><td>${esc(st.name)}</td>${ALL_SETS.map(s => scCellHTML(st, s, cell(st.sets[s], st, s))).join('')}</tr>`).join('')}</tbody></table></div>
       <h3 class="t-sub">Question heat map <span>(pick a try and a set)</span></h3>
       <div class="key-tabs t-tabs t-modes" role="group" aria-label="Which try">${[['first', '1st try'], ['latest', 'Latest try']].map(([m, w]) => `<button type="button" class="key-tab" data-mode="${m}" aria-pressed="false">${w}</button>`).join('')}</div>
       <div class="key-tabs t-tabs" role="tablist" aria-label="Set">${ALL_SETS.map(s => `<button type="button" class="key-tab" data-heat="${s}">${setLabel(s)}</button>`).join('')}</div>

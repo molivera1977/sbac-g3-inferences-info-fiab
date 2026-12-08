@@ -282,6 +282,10 @@ strong.cue { font-weight: 800; }
 .t-table td b span { display: inline; font-size: inherit; }
 .t-table td b .g-a { color: var(--ok); } .t-table td b .g-b { color: var(--p); } .t-table td b .g-c { color: var(--wa); } .t-table td b .g-d { color: var(--er); }
 .t-now { font-weight: 800; color: var(--wa) !important; }
+/* ⏭ a part started with the teacher's PIN before the part before it was finished (12/7) */
+.t-skip { font-weight: 800; color: #9a3412 !important; background: #ffedd5; border-radius: 6px; padding: 1px 6px; }
+.t-table :where(tr:not(.t-sc-row)) td span.t-skip { display: inline-block; margin-top: 3px; font-size: 0.68rem; }
+.t-working .t-skip { font-size: 0.75rem; }
 .t-working { margin: 0; padding: 0; list-style: none; }
 .t-working li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 8px 12px; margin-bottom: 6px;
   border: 2px solid var(--wab); border-left: 6px solid var(--a); border-radius: 10px; background: #fff; font-size: 0.9rem; }

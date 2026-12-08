@@ -524,12 +524,12 @@
 
   // Past the last take, and to start over mid-set, the teacher's PIN is needed (as on the G5 site).
   // The PIN goes to the score sheet's script and is checked there; no PIN is in this page.
-  async function teacherSays(what) {
+  async function teacherSays(what, warn = '') {
     const t = TEACHERS[chooseTeacher];
     if (!Sheet.connected) {
-      return window.confirm(`Preview: no score sheet is connected, so no PIN is checked here.\nOnce it is connected, ${t}'s PIN is needed to ${what}.\n\nGo ahead?`);
+      return window.confirm(`${warn ? warn + '\n\n' : ''}Preview: no score sheet is connected, so no PIN is checked here.\nOnce it is connected, ${t}'s PIN is needed to ${what}.\n\nGo ahead?`);
     }
-    const typed = window.prompt(`${t}'s PIN to ${what}:`);
+    const typed = window.prompt(`${warn ? warn + '\n\n' : ''}${t}'s PIN to ${what}:`);
     if (typed === null) return false;
     try {
       const r = await Sheet.loadScores(chooseTeacher, typed.trim(), true);
@@ -558,7 +558,13 @@
   async function skipAhead(level) {
     if (trying || GUEST) return;   // Try it never shows the choose page; a guest has every set open, so no PIN
     const me = who(chooseTeacher, chooseName);
-    if (!(await teacherSays(`let ${chooseName} start ${SET_NAMES[level]} now`))) return;
+    // Marcos 12/7 ("Warn + show each skip"; Ms. Richardson's first day, 11 students went past the Warm Up with her PIN): the
+    // box says first that the part before is not finished, so a student taps Cancel and a teacher skips only on purpose.
+    // Class Scores marks every skip (teacher.js skipsOf).
+    const prev = ORDER[ORDER.indexOf(level) - 1], part = `${prev === 'W' || prev === 'R' ? 'the ' : ''}${SET_NAMES[prev]}`;
+    const warn = `⚠️ ${chooseName} has not finished ${part} yet.\nStudents: tap Cancel and do ${part} first.\n\n` +
+      `Teacher: type your PIN only to skip ${part} on purpose. Class Scores will show the skip.`;
+    if (!(await teacherSays(`let ${chooseName} start ${SET_NAMES[level]} now`, warn))) return;
     if (who(chooseTeacher, chooseName) !== me || document.body.dataset.screen !== 'choose') return;   // another student, or the page moved on
     const place = choosePlaces[level];
     if (place) { beginSet(place.set); return; }   // saved work found meanwhile: keep going
